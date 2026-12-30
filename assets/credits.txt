@@ -1,0 +1,5 @@
+Night Shift — typography and icon credits
+
+DM Sans and Barlow Condensed: SIL Open Font License, see the accompanying OFL files.
+Permanent Marker: Copyright (c) 2010 by Font Diner, Inc. All rights reserved. Licensed under Apache 2.0, see permanentmarker-APACHE.txt.
+GitHub mark: Primer Octicons, MIT, see octicons-MIT.txt.
